@@ -1,0 +1,6 @@
+{
+  "name": "NextPlayer Fix",
+  "description": "LSPosed module and configuration companion for Next Player video player",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

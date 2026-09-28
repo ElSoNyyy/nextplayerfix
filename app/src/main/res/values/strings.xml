@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">NextPlayer Fix</string>
+    <string name="xposed_description">LSPosed module to enhance Next Player with background playback, custom speed limits, audio focus control, and hardware decoding fixes.</string>
+</resources>

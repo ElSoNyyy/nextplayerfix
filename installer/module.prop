@@ -1,0 +1,6 @@
+id=nextplayer-lsposed
+name=NextPlayer Fix (LSPosed Module)
+version=v1.0.0
+versionCode=100
+author=elsony
+description=LSPosed module to enhance Next Player with background playback, custom playback speeds, audio focus controls, and decoder fixes.
